@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>波動拳ディフェンス (完全版)</title>
+  <link rel="stylesheet" href="10s.css">
+</head>
+<body>
+
+  <h1>波動拳ディフェンス</h1>
+  <div id="info">スコア: <span id="score">0</span></div>
+  <canvas id="gameCanvas" width="800" height="320"></canvas>
+  <div id="command-display">コマンド履歴: なし （Wでジャンプ）</div>
+
+  <div id="controls">
+    <div><strong>【波動拳（地上・空中迎撃 / 緑シールド破壊）】</strong> <span class="key">S</span> → <span class="key">D</span> → <span class="key">Space</span></div>
+    <div><strong>【昇龍拳（対空・無敵アッパー / オレンジ飛行兵撃破）】</strong> <span class="key">D</span> → <span class="key">S</span> → <span class="key">D</span> → <span class="key">Space</span></div>
+    <div><strong>【真空波動拳（ゲージMAX時・全敵一撃貫通）】</strong> <span class="key super-key">S</span> → <span class="key super-key">D</span> → <span class="key super-key">S</span> → <span class="key super-key">D</span> → <span class="key super-key">Space</span></div>
+    <div class="sub-note"><strong>【ジャンプ回避】</strong> <span class="key">W</span> / <strong>【弱気弾】</strong> <span class="key">Space</span> のみ / <strong>【リスタート】</strong> <span class="key">R</span></div>
+  </div>
+
+  <script src="10s.js"></script>
+</body>
+</html>
